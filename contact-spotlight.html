@@ -116,7 +116,7 @@
               <h4>Location</h4>
               <p>
 3001 Buckhorn Road, Lakefield, <br> ON, Canada, K0L 2H0</p>
-              <a href="#">View on Google Maps</a>
+              <a href="map">View on Google Maps</a>
             </div>
           </div>
         </div>
@@ -139,16 +139,18 @@
       <div class="col-md-12">
         <div class="contact-form">
 
-               <form id="project-consultation"
-      action="https://formsubmit.co/matt@spotlighthomeandlifestyle.com"
-      method="POST">
-      
+           <form id="project-consultation" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="035fdc75-c8d0-4695-b1aa-284b303d9908">
+        
 
-        <!-- Email settings -->
-  <input type="hidden" name="_subject" value="New Project Consultation Request - Spotlight Home & Lifestyle">
-  <input type="hidden" name="_template" value="table">
+       <!-- Redirect to Custom Thank You Page -->
+    <input type="hidden" name="redirect" value="https://spotlighthomeandlifestyle.com/thank-you.html">
 
-  <input type="hidden" name="_next" value="https://spotlighthomeandlifestyle.com/thank-you.html">
+    <!-- Email Subject -->
+    <input type="hidden" name="subject" value="New Website Inquiry - Spotlight Home & Lifestyle">
+
+    <!-- Email Template -->
+    <input type="hidden" name="from_name" value="Spotlight Website Inquiry">
 
             <!-- Name + Location -->
             <div class="row">
